@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel = "stylesheet"  type="text/css" href="css/style.css" />    
+    <script defer src="js/basic.js"></script>
+    <title>Contact Me</title>
+</head>
+<body>
+    <!--navigation bar-->
+<nav class="navbar">
+    <h2>My CV</h2>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+    </ul>
+</nav>
+
+<header class="hero">
+    <h1>Contact Me</h1>
+
+<form id="contactForm" onsubmit="return validateForm()">
+
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+    <label for="confirmEmail">Confirm Email:</label>
+    <input type="email" id="confirmEmail" name="confirmEmail" placeholder="Confirm email" required>
+
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone" placeholder="01234 567890" required>
+
+    <label for="date">Project Date:</label>
+    <input type="date" id="date" name="date" required>
+
+    <label for="duration">Duration (days):</label>
+    <input type="number" id="duration" name="duration" min="1" required>
+
+    <label>Preferred Contact Method:</label>
+    <input type="radio" id="contactEmail" name="contactMethod" value="Email" checked>
+    <label for="contactEmail">Email</label>
+    <input type="radio" id="contactSMS" name="contactMethod" value="SMS">
+    <label for="contactSMS">SMS</label>
+
+    <button type="submit">Submit</button>
+</form>
+</header>
+
+</body>
+</html>
