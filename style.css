@@ -1,0 +1,134 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    background-color: rgb(206, 224, 245);
+}
+
+/*navigation bar*/
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(165, 201, 242);
+    padding: 15px;
+    color: black;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/*hero section*/
+.hero{
+    text-align: center;
+    padding: 60px 20px;
+    height: auto;
+}
+
+button{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(165, 201, 242);
+    border: none;
+    color: black;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 6px 0 #0d4f5b;
+}
+
+button:active {
+    box-shadow: none;
+    transform: translateY(6px);
+}
+
+.content {
+    width: 70%;
+    margin: 40px auto;
+    padding: 20px;
+    background-color:  rgb(165, 201, 242);
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+h1, h2, h3 {
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+skill-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;     
+}
+
+.skill-icon {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.stars {
+    margin-left: auto;       
+    font-size: 18px;
+    color: gold;
+}
+
+/* Contact form tweaks */
+.hero form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: rgb(206, 224, 245);
+    border-radius: 8px;
+    width: 70%;
+    margin: 20px auto;
+}
+
+.hero form label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    align-self: flex-start;
+}
+
+.hero form input[type="text"],
+.hero form input[type="email"],
+.hero form input[type="date"] {
+    padding: 8px;
+    margin-bottom: 10px;
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+    box-sizing: border-box;
+}
+
+.hero form button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
